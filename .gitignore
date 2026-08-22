@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.next/
+dist/
+.env
+*.db
+*.log
+.pytest_cache/
+coverage.xml
+htmlcov/
+.env.local

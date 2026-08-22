@@ -1,0 +1,24 @@
+[project]
+classifiers = ["Private :: Do Not Upload"]
+name = "shopnexus"
+version = "1.0.0"
+description = "Distributed E-Commerce Marketplace"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi==0.110.0",
+  "uvicorn[standard]==0.27.0",
+  "sqlalchemy==2.0.27",
+  "pydantic==2.6.0",
+  "pydantic-settings==2.1.0",
+  "python-jose[cryptography]==3.3.0",
+  "passlib[bcrypt]==1.7.4",
+  "python-multipart==0.0.9",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--cov=backend/app --cov-report=term-missing"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
