@@ -46,3 +46,8 @@ try:
     from app.modules.analytics.routes import router as analytics_router
     app.include_router(analytics_router, prefix="/api/v1/analytics", tags=["analytics"])
 except Exception: pass
+
+try:
+    from app.modules.recommendations.routes import router as recommendations_router
+    app.include_router(recommendations_router, prefix="/api/v1/recommendations", tags=["recommendations"])
+except Exception: pass
